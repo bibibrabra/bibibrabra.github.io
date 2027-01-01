@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <title>bibibrabra — Humanity × Tech</title>
-  <meta name="description" content="bibibrabra — Humanity × Tech. AI-native product builder and growth marketer. Universe enthusiast. Perfectionist. Here to share a little light.">
+  <title>bibibrabra — Humanity × Technology</title>
+  <meta name="description" content="bibibrabra — Humanity × Technology. AI-native product builder and growth marketer. A refined universe enthusiast, sharing a little light">
   <meta name="theme-color" content="#0b0e19">
   <link rel="canonical" href="https://bibibrabra.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="bibibrabra">
-  <meta property="og:title" content="bibibrabra — Humanity × Tech">
-  <meta property="og:description" content="Humanity × Tech. AI-native product builder and growth marketer.">
+  <meta property="og:title" content="bibibrabra — Humanity × Technology">
+  <meta property="og:description" content="Humanity × Technology. AI-native product builder and growth marketer.">
   <meta property="og:url" content="https://bibibrabra.github.io/">
   <meta property="og:image" content="https://bibibrabra.github.io/assets/avatar.png">
   <meta property="og:image:width" content="320">
@@ -21,8 +21,8 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_TW">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="bibibrabra — Humanity × Tech">
-  <meta name="twitter:description" content="Humanity × Tech. AI-native product builder and growth marketer.">
+  <meta name="twitter:title" content="bibibrabra — Humanity × Technology">
+  <meta name="twitter:description" content="Humanity × Technology. AI-native product builder and growth marketer.">
   <meta name="twitter:image" content="https://bibibrabra.github.io/assets/avatar.png">
   <link rel="icon" type="image/png" href="assets/avatar.png">
   <style>
@@ -49,20 +49,21 @@
         #13152b;
     }
     header::after{content:"";display:block;height:1px;background:var(--gradient);opacity:.65}
-    .hero{padding:88px 0;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);align-items:center;gap:64px}
-    h1{display:flex;align-items:center;gap:15px;margin-bottom:23px;font-size:11.5px;line-height:1.5;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:#d8cce9}
+    .hero{width:min(1240px,calc(100% - 80px));padding:80px 0;display:grid;grid-template-columns:minmax(0,1fr) 340px;align-items:center;gap:32px}
+    .hero>div:first-child{container-type:inline-size;min-width:0}
+    h1{display:flex;align-items:center;gap:15px;margin-bottom:23px;font-size:15px;line-height:1.7;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#EDEAF7}
     h1::before{content:"";flex:none;width:30px;height:1px;background:linear-gradient(90deg,#626ff9 0%,#af6adf 50%,#fa66c6 100%)}
     .headline{
       display:block;width:fit-content;padding:0 5px 6px 0;
-      font-family:var(--serif);font-size:48px;font-weight:700;line-height:1.18;letter-spacing:.025em;
-      background:linear-gradient(90deg,#a8adfe 0%,#d2a1f1 50%,#f5a8e1 100%);
+      font-family:var(--serif);font-size:clamp(40px,10.2cqw,89px);font-weight:700;line-height:1.18;letter-spacing:-.005em;white-space:nowrap;
+      background:linear-gradient(90deg,#9ba5ff 0%,#dc95ff 50%,#ff91de 100%);
       -webkit-background-clip:text;background-clip:text;color:transparent;
     }
-    .role{display:block;margin-top:16px;font-size:15px;line-height:1.8;font-weight:400;letter-spacing:.02em;color:#eeeaf5}
+    .role{display:block;margin-top:16px;font-size:21px;line-height:1.9;font-weight:500;letter-spacing:.01em;color:#EDEAF7}
     .intro{
       display:flex;align-items:center;gap:10px;margin-top:30px;padding-top:23px;
-      max-width:510px;border-top:1px solid rgba(255,255,255,.12);
-      font-family:var(--serif);font-size:21px;font-style:italic;font-weight:400;line-height:1.6;letter-spacing:.02em;color:#d0c8df;
+      max-width:none;border-top:1px solid rgba(255,255,255,.16);
+      font-family:var(--serif);font-size:22px;font-style:italic;font-weight:600;line-height:1.75;letter-spacing:.01em;color:#F5EDFF;
     }
     .spark{flex:none;width:10px;height:10px;color:#d7b4f2}
     .art{position:relative;width:300px;height:300px;justify-self:center}
@@ -110,12 +111,13 @@
 
     @media(max-width:800px){
       :root{--width:calc(100% - 32px)}
-      .hero{display:flex;flex-direction:column-reverse;text-align:center;padding:54px 0 56px;gap:36px}
-      h1{justify-content:center;margin-bottom:17px;font-size:11px}
-      .headline{margin:0 auto;font-size:38px}
-      .role{font-size:14px;margin-top:12px;text-wrap:balance}
-      .intro{justify-content:center;max-width:none;margin-top:24px;padding-top:20px;font-size:19px;text-wrap:balance}
-      .intro .spark{display:none}
+      .hero{width:calc(100% - 24px);display:flex;flex-direction:column-reverse;text-align:center;padding:48px 0 48px;gap:36px}
+      .hero>div:first-child{width:100%}
+      h1{justify-content:center;margin-bottom:17px;font-size:14px}
+      .headline{margin:0 auto;font-size:clamp(28px,calc((100vw - 32px)/9.3),76px);letter-spacing:-.015em}
+      .role{font-size:19px;margin-top:12px;text-wrap:balance}
+      .intro{display:block;max-width:none;margin-top:24px;padding-top:20px;font-size:21px;text-wrap:balance}
+      .intro .spark{display:inline-block;vertical-align:middle;margin-right:2px}
       .art{width:204px;height:204px}
       .portrait{inset:14px}
       .portrait img{border-width:3px}
@@ -134,18 +136,18 @@
     }
     @media(max-width:360px){
       :root{--width:calc(100% - 24px)}
-      .headline{font-size:32px}
-      .intro{font-size:18px}
+      .hero{width:calc(100% - 20px)}
+      .headline{font-size:calc((100vw - 26px)/9.3)}
+      .intro{font-size:20px}
+      .role{font-size:18px}
       h3{font-size:25px}
       .card{padding:6px}
       .body{padding-left:4px;padding-right:4px}
       .zh{font-size:10px;letter-spacing:-.04em}
     }
     @media(min-width:801px) and (max-width:1104px){
-      .hero{gap:40px}
-      .headline{font-size:42px}
-      .intro{font-size:19px}
-      .art{width:240px;height:240px}
+      .hero{width:calc(100% - 56px);grid-template-columns:minmax(0,1fr) 238px;gap:20px;padding:72px 0}
+      .art{width:210px;height:210px}
       .body{padding:22px 10px 16px}
       h3{font-size:27px}
       .zh{font-size:11px;letter-spacing:-.04em}
@@ -154,9 +156,8 @@
       .zh{font-size:11px;letter-spacing:-.025em}
     }
     @media(min-width:801px) and (max-width:900px){
-      .hero{grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr);gap:32px}
-      .headline{font-size:39px}
-      .art{width:220px;height:220px}
+      .hero{grid-template-columns:minmax(0,1fr) 206px;gap:16px}
+      .art{width:180px;height:180px}
       .zh{font-size:10.5px;letter-spacing:-.04em}
     }
     @media(prefers-reduced-motion:reduce){.card{transition:none}}
@@ -167,10 +168,10 @@
     <div class="inner hero">
       <div>
         <h1>bibibrabra</h1>
-        <p class="pitch"><span class="headline">Humanity × Tech.</span> <span class="role">AI-native product builder and growth marketer.</span></p>
+        <p class="pitch"><span class="headline">Humanity × Technology.</span> <span class="role">AI-native product builder and growth marketer.</span></p>
         <p class="intro">
           <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12C11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg>
-          <span>Universe enthusiast. Perfectionist. Here to share a little light.</span>
+          <span>A refined universe enthusiast, sharing a little light</span>
         </p>
       </div>
       <div class="art">
