@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>bibibrabra — Humanity × Technology</title>
-  <meta name="description" content="bibibrabra — Humanity × Technology. AI-native product builder and growth marketer. A refined universe enthusiast, sharing a little light">
+  <meta name="description" content="bibibrabra — Humanity × Technology. AI-native product builder and growth marketer. A universe lover sharing a little light">
   <meta name="theme-color" content="#0b0e19">
   <link rel="canonical" href="https://bibibrabra.github.io/">
   <meta property="og:type" content="website">
@@ -49,13 +49,13 @@
         #13152b;
     }
     header::after{content:"";display:block;height:1px;background:var(--gradient);opacity:.65}
-    .hero{width:min(1240px,calc(100% - 80px));padding:80px 0;display:grid;grid-template-columns:minmax(0,1fr) 340px;align-items:center;gap:32px}
+    .hero{width:var(--width);padding:80px 0;display:grid;grid-template-columns:minmax(0,1fr) 340px;align-items:center;gap:64px}
     .hero>div:first-child{container-type:inline-size;min-width:0}
     h1{display:flex;align-items:center;gap:15px;margin-bottom:23px;font-size:15px;line-height:1.7;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#EDEAF7}
     h1::before{content:"";flex:none;width:30px;height:1px;background:linear-gradient(90deg,#626ff9 0%,#af6adf 50%,#fa66c6 100%)}
     .headline{
       display:block;width:fit-content;padding:0 5px 6px 0;
-      font-family:var(--serif);font-size:clamp(40px,10.2cqw,89px);font-weight:700;line-height:1.18;letter-spacing:-.005em;white-space:nowrap;
+      font-family:var(--serif);font-size:44px;font-weight:700;line-height:1.18;letter-spacing:-.005em;white-space:nowrap;
       background:linear-gradient(90deg,#9ba5ff 0%,#dc95ff 50%,#ff91de 100%);
       -webkit-background-clip:text;background-clip:text;color:transparent;
     }
@@ -111,10 +111,10 @@
 
     @media(max-width:800px){
       :root{--width:calc(100% - 32px)}
-      .hero{width:calc(100% - 24px);display:flex;flex-direction:column-reverse;text-align:center;padding:48px 0 48px;gap:36px}
+      .hero{width:var(--width);display:flex;flex-direction:column-reverse;text-align:center;padding:48px 0 48px;gap:36px}
       .hero>div:first-child{width:100%}
       h1{justify-content:center;margin-bottom:17px;font-size:14px}
-      .headline{margin:0 auto;font-size:clamp(28px,calc((100vw - 32px)/9.3),76px);letter-spacing:-.015em}
+      .headline{margin:0 auto;font-size:clamp(22px,calc(27px + (100vw - 390px) * .03),36px);letter-spacing:-.015em}
       .role{font-size:19px;margin-top:12px;text-wrap:balance}
       .intro{display:block;max-width:none;margin-top:24px;padding-top:20px;font-size:21px;text-wrap:balance}
       .intro .spark{display:inline-block;vertical-align:middle;margin-right:2px}
@@ -136,8 +136,7 @@
     }
     @media(max-width:360px){
       :root{--width:calc(100% - 24px)}
-      .hero{width:calc(100% - 20px)}
-      .headline{font-size:calc((100vw - 26px)/9.3)}
+      .headline{font-size:clamp(22px,calc(27px + (100vw - 390px) * .03),36px)}
       .intro{font-size:20px}
       .role{font-size:18px}
       h3{font-size:25px}
@@ -146,8 +145,9 @@
       .zh{font-size:10px;letter-spacing:-.04em}
     }
     @media(min-width:801px) and (max-width:1104px){
-      .hero{width:calc(100% - 56px);grid-template-columns:minmax(0,1fr) 238px;gap:20px;padding:72px 0}
-      .art{width:210px;height:210px}
+      .hero{grid-template-columns:minmax(0,1fr) 276px;gap:40px;padding:72px 0}
+      .headline{font-size:clamp(32px,calc((100vw - 380px)/10.5),44px)}
+      .art{width:240px;height:240px}
       .body{padding:22px 10px 16px}
       h3{font-size:27px}
       .zh{font-size:11px;letter-spacing:-.04em}
@@ -156,8 +156,8 @@
       .zh{font-size:11px;letter-spacing:-.025em}
     }
     @media(min-width:801px) and (max-width:900px){
-      .hero{grid-template-columns:minmax(0,1fr) 206px;gap:16px}
-      .art{width:180px;height:180px}
+      .hero{grid-template-columns:minmax(0,1fr) 256px;gap:32px}
+      .art{width:220px;height:220px}
       .zh{font-size:10.5px;letter-spacing:-.04em}
     }
     @media(prefers-reduced-motion:reduce){.card{transition:none}}
@@ -168,10 +168,10 @@
     <div class="inner hero">
       <div>
         <h1>bibibrabra</h1>
-        <p class="pitch"><span class="headline">Humanity × Technology.</span> <span class="role">AI-native product builder and growth marketer.</span></p>
+        <p class="pitch"><span class="headline">Humanity × Technology</span> <span class="role">AI-native product builder and growth marketer.</span></p>
         <p class="intro">
           <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12C11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg>
-          <span>A refined universe enthusiast, sharing a little light</span>
+          <span>A universe lover sharing a little light</span>
         </p>
       </div>
       <div class="art">
